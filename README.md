@@ -1,13 +1,27 @@
-# Story Quest - Expanded Edition
+## Story Quest 📚
 
-An iPad-friendly, static chapter-book reading game for strong early-elementary readers. Includes 20 original books, 200 chapters, 200 quiz questions, a 10-day trail, browser read-aloud support, and a chapter-based pretend toy reward system with a $20 monthly cap.
+An AI-built, gamified reading app designed to help my first grader develop a reading habit. Test it out here: 
 
-## Run locally
+## Understanding the User
 
-Open index.html in a modern web browser, or use a static web server. No installation, backend, or API keys are required.
+I started by defining my daughter's persona:
 
-## Publish on GitHub Pages
+- A creative, visual and auditory learner who grasps concepts quickly through videos and songs.
+- A reluctant reader who perceives reading as a chore rather than a recreational activity.
+- An enthusiastic iPad gamer with a strong competitive spirit.
+- Highly motivated by rewards, particularly toys.
 
-Upload all extracted files to the root of a public repository. In Settings > Pages, select Deploy from a branch, main, and / (root), then save. GitHub Pages will publish the site.
+## Defining the Product Requirements
 
-Progress is saved in localStorage for the current browser and origin. Moving from the original hosted version to a GitHub Pages URL starts a new local reading record and reward bank. No personal progress or child name is included in this public source.
+The goal was to make reading feel like a game while developing sustained reading habits and comprehension across multiple chapters.
+
+I designed the experience around four principles:
+
+- **Reading:** Age-appropriate chapter books that require readers to retain context across chapters.
+- **Gamification:** Unlockable levels, comprehension challenges, badges and visible progress.
+- **Incentives:** Digital rewards that accumulate toward a real-world toy, capped at $20 per month.
+- **User experience:** An iPad-responsive interface with engaging illustrations, a pink color palette and optional read-aloud support.
+
+## Building the MVP and Iterating
+
+I used ChatGPT to build the initial application and tested it with my daughter. The first version was functional, but observing her actual usage revealed that I had underestimated her reading ability. She completed the chapters much faster than anticipated and needed a more challenging experience. I expanded content to span 2 books a day with 10 chapters each, and a quiz at the end of each book to check her understanding. I built the challenge for 10 days to stay within token limits while also allowing for further iteration.
